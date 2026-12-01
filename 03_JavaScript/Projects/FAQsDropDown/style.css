@@ -1,60 +1,71 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
+*{
   padding: 0;
-  font-family: sans-serif;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-.faq-container {
-  max-width: 600px;
-  margin: 50px auto;
-  padding: 0 20px;
+html{
+  font-size: 10px;
+  color: aliceblue;
 }
 
-.faq-container h2 {
-  margin-bottom: 20px;
-}
-
-.faq-item {
-  border-bottom: 1px solid #ddd;
-}
-
-.faq-question {
+.FAQ{
+  padding: 0 18%;
+  min-height: 100vh;
   width: 100%;
-  background: none;
-  border: none;
-  padding: 18px 0;
-  text-align: left;
-  font-size: 1.1rem;
-  font-weight: 600;
-  cursor: pointer;
+  background-color: rgb(47, 39, 39);
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
 }
 
-.icon {
-  font-size: 1.4rem;
-  transition: transform 0.3s ease;
+.faq-container{
+  padding: 5px 15px;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
 }
 
-.faq-answer {
+.FAQ .faq-container h1{
+  font-size: 4.2rem;
+}
+
+.faq-item{
+  padding: 5px 15px;
+  height: 100%;
+  width: 100%;
+  background-color: burlywood;
+  border-radius: 12px;
+}
+
+.faq-container .faq-item .question{
+  font-size: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.faq-container .faq-item .answer{
+  margin-top: 5px;
+  font-size: 1.65rem;
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.3s ease;
+  transition: max-height 0.8s ease;
 }
 
-.faq-answer p {
-  padding-bottom: 18px;
-  color: #555;
-  line-height: 1.5;
+.icon{
+  margin-right: 8px;
+  transition: all 0.5s ease;
 }
 
-/* Active state when clicked */
-.faq-item.active .faq-answer {
-  max-height: 200px; /* Adjust if your answers are very long */
+.icon.active{
+  transform: rotate(-180deg);
 }
 
-.faq-item.active .icon {
-  transform: rotate(45deg); /* Turns '+' into an 'x' */
+.faq-container .faq-item .answer.active{
+  max-height: 200px;
 }
