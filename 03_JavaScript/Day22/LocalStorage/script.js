@@ -11,7 +11,7 @@ let data = localStorage.getItem("city");
 console.log(`Local storage data at city: ${data}`);
 
 //Remove Item
-localStorage.removeItem("name");
+localStorage.removeItem("course");
 
 //Length
 console.log(`Length of local storage: ${localStorage.length}`);
@@ -20,3 +20,19 @@ console.log(`Length of local storage: ${localStorage.length}`);
 if(localStorage.length === 8){
     localStorage.clear();
 }
+
+
+/* Object in Local Storage */
+let user = {
+    name: "Yuvraj",
+    age: 21,
+    skills: ["HTML", "CSS", "JS"]
+};
+
+//Store
+localStorage.setItem("USER", JSON.stringify(user));
+
+//Retrieve
+let objectData = JSON.parse(localStorage.getItem("USER"));
+
+console.log(objectData);
