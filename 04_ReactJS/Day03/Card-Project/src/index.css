@@ -1,0 +1,187 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  color: black;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+  font-size: 10px;
+  background-color: #F0F0F0;
+}
+
+.parent{
+  padding: 11px;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card{
+  padding: 15px;
+  height: 350px;
+  width: 280px;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card .top{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top img{
+  padding: 3px;
+  height: 55px;
+  width: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #dadada;
+  transition: all .5s;
+}
+
+.top img:hover{
+  scale: 1.1;
+}
+
+.top p{
+  height: 35px;
+  padding: 1px 9px;
+  display: flex;
+  border: 1px solid #e4e2e2;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.45rem;
+  font-weight: 550;
+  border-radius: 8px;
+  transition: all .5s;
+}
+
+.top p:hover{
+  background-color: #8b8b8b;
+}
+
+.center h3{
+  font-size: 1.8rem;
+  font-weight: 550;
+}
+.center h3 span{
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #aeaeae;
+}
+
+.center h2{
+  font-size: 2.1rem;
+  font-weight: 650;
+
+}
+.center .tag{
+  display: flex;
+  margin-top: 10px;
+  gap: 5px;
+}
+.center .tag h4{
+  font-size: 1.25rem;
+  background-color: #e4e4e4;
+  color: #202020;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 3px;
+  transition: all .5s;
+}
+
+.center .tag h4:hover{
+  background-color: yellowgreen;
+}
+
+.bottom{
+  padding: 15px 0px;
+  border-top: 1px solid grey;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottom button{
+  background-color: rgb(18, 18, 18);
+  color: white;
+  padding: 7px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  transition: all .5s;
+}
+
+.bottom button:hover{
+  background-color: blueviolet;
+}
+
+.bottom h3{
+  font-size: 1.75rem;
+  letter-spacing: 0.7px;
+}
+
+.bottom p{
+  font-size: 1.1rem;
+  color: #8b8b8b;
+}
+
+/* NavBar */
+.navbar{
+  padding: 10px 7%;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background-color: #202020;
+}
+
+.navbar .nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav .logo h1{
+  color: white;
+  font-size: 3.8rem;
+}
+
+.nav .links ul{
+  display: flex;
+  gap: 25px;
+}
+
+.nav .links ul li{
+  list-style: none;
+  color: white;
+  font-size: 1.95rem;
+}
+
+/* Footer */
+.footer{
+  width: 100%;
+  background-color: #202020;
+  padding: 8px 0;
+}
+
+.footer p{
+  text-align: center;
+  font-size: 2rem;
+  color: white;
+}
