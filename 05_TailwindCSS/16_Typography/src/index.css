@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&display=swap');
+@import "tailwindcss";
+
+@theme{
+  --font-customNew: "Edu QLD Hand", cursive;
+}
+
+@layer base{
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html{
+    font-size: 20px;
+  }
+}
